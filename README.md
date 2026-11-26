@@ -14,23 +14,22 @@
 
 ### 🌐 Frontend Development
 <p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,figma,tailwind" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,tailwind,figma" />
 </p>
 
 ### ⚙️ Backend & Systems Development
 <p>
-  <img src="https://skillicons.dev/icons?i=cs,dotnet,cpp,qt" />
+  <img src="https://skillicons.dev/icons?i=cs,dotnet,nodejs,cpp,qt" />
 </p>
 
 ### 🗄 Databases & Tools
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,git" />
+  <img src="https://skillicons.dev/icons?i=postgres,docker,nginx,git" />
 </p>
 
-* Layout & Styling: HTML5 (Semantic markup), CSS3 (Flexbox, Grid, Modern UI effects)
+* Layout & Styling: HTML5 (Semantic markup), CSS3 (Flexbox, Grid, Tailwind CSS, Modern UI effects)
 * Design & Prototyping: Figma for UI/UX wireframing and layouts
-
-* Backend Development: C#, .NET (ASP.NET Core), database design with PostgreSQL
+* Backend Development: C#, .NET (ASP.NET Core, Entity Framework Core), Node.js, PostgreSQL, Docker & Nginx
 * System & Desktop Development: C++, Qt / QML
 
 ---
@@ -43,23 +42,23 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🍸 <a href="https://github.com/Nw1IE/Day-Night-Bar">Day-Night-Bar</a></h3>
-      <p><b>Description:</b> A modern website for a nightclub featuring a fully responsive layout and a vibrant nightlife-inspired aesthetic.</p>
-      <p><b>Tech Stack:</b> React, Vite, JavaScript, HTML5/CSS3</p>
-      <p><i>Implemented semantic page layout integrated with custom styling and smooth transitions to deliver a high-quality visual response.</i></p>
+      <p><b>Description:</b> A full-stack web application for a bar featuring an interactive menu, promotions, announcements, and a real-time admin panel.</p>
+      <p><b>Tech Stack:</b> C#, ASP.NET Core, EF Core, PostgreSQL, JavaScript, Vite, Docker, Nginx</p>
+      <p><i>Built a containerized REST API with HttpOnly JWT cookie authentication, IP-based rate limiting, brute-force protection, and a responsive SEO-ready frontend.</i></p>
     </td>
     <td width="50%" valign="top">
       <h3>📝 <a href="https://github.com/Nw1IE/Blog">Blog Platform</a></h3>
       <p><b>Description:</b> A lightweight and high-performance web platform for publishing articles and microblogging.</p>
-      <p><b>Tech Stack:</b> React, JavaScript, HTML5/CSS3</p>
-      <p><i>Engineered a clean component structure stripped of unnecessary markup, focusing deeply on semantic tags and an optimal layout grid for readability.</i></p>
+      <p><b>Tech Stack:</b> TypeScript, Vite, Tailwind CSS, HTML5/CSS3</p>
+      <p><i>Engineered a clean, strongly-typed vanilla TypeScript architecture without heavy framework overhead, focusing on semantic markup and readable layout.</i></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top" colspan="2">
       <h3>🖼 <a href="https://github.com/Nw1IE/Live-ToDo-Wallpaper">Live ToDo Wallpaper</a></h3>
-      <p><b>Description:</b> An experimental desktop/system application that seamlessly merges custom live wallpapers with a fully functional To-Do list tracker.</p>
-      <p><b>Tech Stack:</b> C++, C#, Qt</p>
-      <p><i>Explored the boundaries of custom desktop rendering and operating system integration. Serves as a practical showcase of bridging C-based frameworks and the .NET runtime environment.</i></p>
+      <p><b>Description:</b> A Windows desktop web application that combines looping live <code>.mp4</code> background videos with an interactive To-Do tracker.</p>
+      <p><b>Tech Stack:</b> Node.js, JavaScript, HTML5/CSS3, PM2, Windows Batch</p>
+      <p><i>Built a lightweight local server delivering video backgrounds under a glassmorphic To-Do UI, with background process management via PM2 and automated Windows setup scripts.</i></p>
     </td>
   </tr>
 </table>
@@ -67,7 +66,7 @@
 ---
 
 ## 📈 Core Focus Right Now
-I am currently diving deeper into ASP.NET Core architecture, advanced PostgreSQL database optimization, and building full-stack scalable web applications powered by React + .NET. Additionally, I am passionate about workflow automation and system-level programming.
+I am currently diving deeper into ASP.NET Core architecture, advanced PostgreSQL database optimization, and building full-stack scalable web applications powered by React / TypeScript + .NET. Additionally, I am passionate about workflow automation, Docker deployments, and system-level programming.
 
 ---
 
