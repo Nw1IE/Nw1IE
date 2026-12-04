@@ -1,6 +1,10 @@
 # Hi there! I'm Evgeniy 👋
 
 <p align="center">
+  <img src="./snow.gif" alt="Falling snow animation" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=700&lines=Full-Stack+Developer;Building+Scalable+Backend;Crafting+Modern+Web+Interfaces" alt="Typing SVG" />
 </p>
 
